@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>contact — KMIARKIVES</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Estilo -->
+   <style>
+    /* PALETA */
+:root {
+  --pink: #e38fb0;
+  --pink-light: #f4b6cc;
+  --black-soft: #222;
+  --bg-soft: #faf7f8;
+}
+
+/* GENERAL */
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-soft);
+  font-size: 18px;
+  color: var(--black-soft);
+  line-height: 1.6;
+}
+
+/* NAVBAR */
+.navbar {
+  padding: 1.2rem 2rem;
+  background-color: transparent !important;
+}
+
+.nav-link {
+  color: var(--black-soft) !important;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.nav-link:hover {
+  color: var(--pink) !important;
+  opacity: 0.8;
+}
+
+/* BANNER */
+.container-banner {
+  width: 100%;
+  margin-top: 20px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.banner-img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* TITULOS */
+.titulo {
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  margin-bottom: 10px;
+}
+
+/* CARDS */
+.card {
+  border: none;
+  border-radius: 0;
+  background-color: white;
+}
+
+.card-img-top {
+  height: 350px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 1.2rem 0;
+}
+
+.card-title {
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}
+
+.card-text {
+  color: #555;
+}
+
+/* BOTÓN */
+.btn-pink {
+  background-color: var(--pink-light);
+  color: white;
+  font-weight: bold;
+  border: none;
+  transition: 0.3s ease;
+}
+
+.btn-pink:hover {
+  background-color: var(--pink);
+}
+
+/* FOOTER */
+.footer {
+  background-color: var(--pink);
+  padding: 2rem 0;
+  text-align: center;
+  color: white;
+  margin-top: 60px;
+}
+   </style>
+  
+</head>
+
+<body>
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="../index.html">
+      <img src="recursos/logofin.png" width="60">
+    </a>
+
+    <ul class="nav ms-auto">
+      <li class="nav-item"><a class="nav-link" href="c:\Users\viver\OneDrive\Documentos\DISENOWEB\index\index.html">WORK</a></li>
+      <li class="nav-item"><a class="nav-link" href="c:\Users\viver\OneDrive\Documentos\DISENOWEB\index\about.html">ABOUT</a></li>
+      <li class="nav-item"><a class="nav-link" href="c:\Users\viver\OneDrive\Documentos\DISENOWEB\index\contact.html">CONTACT</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!--CARDS-->
+
+<section class="container mt-5">
+  <h1 class="titulo">TRABAJEMOS JUNTOS</h1>
+
+<form class="row g-3">
+  <div class="col-md-6">
+    <label for="inputEmail4" class="form-label">Nombre completo</label>
+    <input type="email" class="form-control" id="inputEmail4">
+  </div>
+  <div class="col-md-6">
+    <label for="inputPassword4" class="form-label">Número de teléfono</label>
+    <input type="password" class="form-control" id="inputPassword4">
+  </div>
+  <div class="col-12">
+    <label for="inputAddress" class="form-label">Email</label>
+    <input type="text" class="form-control" id="inputAddress" placeholder="@email">
+  </div>
+  <div class="col-6">
+    <label for="inputwork" class="form-label">Tipo de contratación</label>
+    <select id="inputwork" class="form-select">
+      <option selected>Contratación por...</option>
+      <option>Contratación por proyecto</option>
+      <option>Contratación por servicio</option>
+      <option>Consultoría</option>
+      </select>
+  </div>
+  <div class="col-md-6">
+    <label for="inputService" class="form-label">Tipo de servicio</label>
+    <select id="inputService" class="form-select">
+      <option selected>Servicio</option>
+      <option>Editorial</option>
+      <option>Branding</option>
+      </select>
+  </div>
+  <div class="col-md-6">
+    <label for="inputTime" class="form-label">Tiempo de contrato</label>
+    <input type="text" class="form-control" id="inputTime" placeholder="meses, semanas, horas">
+  </div>
+  <div class="col-md-6">
+    <label for="inputProyect" class="form-label">Descripción del proyecto</label>
+    <input type="text" class="form-control" id="inputProyect">
+  </div>
+  </div>
+  <div class="col-12">
+    <button type="submit" class="btn btn-pink">CONTRÁTAME</button>
+  </div>
+</form>  
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <p>© 2026 KMIARKIVES — Portafolio de diseño</p>
+</footer>
+
+</section>
